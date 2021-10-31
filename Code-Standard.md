@@ -1,7 +1,5 @@
 This page describes the code standard decisions made in this project.
 
-# Endpoints
-
 ## Resource names
 
 All our resources use **plural** form, e.g. `/users` for the **users** resource.
