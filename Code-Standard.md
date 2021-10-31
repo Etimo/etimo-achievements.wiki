@@ -10,8 +10,8 @@ The following order of endpoints are used in our controllers (and will be reflec
 
 ```
 1. GET /<resource>
-2. GET /<resource>/<id>
 3. POST /<resource>
+2. GET /<resource>/<id>
 4. PUT /<resource>/<id>
 5. DELETE /<resource>/<id>
 ```
