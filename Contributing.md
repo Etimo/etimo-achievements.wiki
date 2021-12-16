@@ -23,6 +23,7 @@ brew link --overwrite node@14
 
 ```
 brew install yarn
+brew link --overwrite yarn
 ```
 
 #### Docker
