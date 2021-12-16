@@ -31,3 +31,9 @@ brew link --overwrite yarn
 ```
 brew install --cask docker
 ```
+
+#### Sha1sum
+
+```
+brew install md5sha1sum
+```
