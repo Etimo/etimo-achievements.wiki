@@ -1,7 +1,3 @@
-# Contributing
-
-This page describes what steps you need to take to be able to contribute to this project.
-
 ## Mac OS X
 
 ### Dependencies
