@@ -15,7 +15,7 @@ Install git simply by typing `git` in a Terminal window. If you have it, you wil
 #### Nodejs
 
 ```
-brew install node
+brew install node@14
 ```
 
 #### Yarn
