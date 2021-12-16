@@ -12,18 +12,11 @@ Install git simply by typing `git` in a Terminal window. If you have it, you wil
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-#### Nodejs
+#### Nodejs & yarn
 
 ```
-brew install node@14
+brew install node@14 yarn
 brew link --overwrite node@14
-```
-
-#### Yarn
-
-```
-brew install yarn
-brew link --overwrite yarn
 ```
 
 #### Docker
@@ -32,8 +25,8 @@ brew link --overwrite yarn
 brew install --cask docker
 ```
 
-#### Sha1sum
+#### Utilities
 
 ```
-brew install md5sha1sum
+brew install md5sha1sum jq
 ```
