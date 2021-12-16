@@ -16,6 +16,7 @@ Install git simply by typing `git` in a Terminal window. If you have it, you wil
 
 ```
 brew install node@14
+brew link --overwrite node@14
 ```
 
 #### Yarn
