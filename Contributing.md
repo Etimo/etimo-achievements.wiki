@@ -7,7 +7,7 @@ Clone the repository and follow the instructions in this file to get started.
 If this is your first time running this project, bootstrap it by running:
 
 ```
-npm run first-run
+npm run bootstrap
 ```
 
 This will install local and global dependencies and create a new database.
