@@ -106,9 +106,3 @@ brew link --overwrite node@14
 ```
 brew install --cask docker
 ```
-
-#### Utilities
-
-```
-brew install md5sha1sum jq
-```
