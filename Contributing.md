@@ -38,6 +38,12 @@ If you need to recreate, migrate and seed the database, use the following script
 npm run db-reset
 ```
 
+If you have recently logged into `pgadmin`, you may need to force reset using the following:
+
+```
+npm run db-reset-force
+```
+
 ### Migrations
 
 To create a database migration:
