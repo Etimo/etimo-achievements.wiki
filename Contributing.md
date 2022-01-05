@@ -22,6 +22,14 @@ npm run start
 
 This will start the project in development mode, and `nodemon` will monitor the project and rebuild everything when source files change.
 
+If you have problems running the project in Docker, you can use the following:
+
+```
+npm run start-host
+```
+
+This will start the app on the host instead. It will however still run the database inside Docker.
+
 ## Database
 
 If you need to recreate, migrate and seed the database, use the following script:
