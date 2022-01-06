@@ -30,6 +30,14 @@ npm run start-host
 
 This will start the app on the host instead. It will however still run the database inside Docker.
 
+### Extensions
+
+If you want to install the recommended VSCode extensions, simply run:
+
+```
+npm run install-extensions
+```
+
 ## Database
 
 If you need to recreate, migrate and seed the database, use the following script:
